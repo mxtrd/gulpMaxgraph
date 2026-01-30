@@ -1,0 +1,15 @@
+// базовые подключения
+// базовые подключения
+@use "globals" as *;
+
+
+// подключения компонентов страницы
+@use "./components/header";
+
+// тестовые стили, удалите их
+.page__body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: var(--vh);
+}
